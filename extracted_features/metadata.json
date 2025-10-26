@@ -1,0 +1,10 @@
+{
+    "total_users": 45,
+    "failed_users": [],
+    "feature_dimensions": 945,
+    "datasets": {
+        "fingerprint": "SOCOFing Real",
+        "iris": "MMU Iris",
+        "face": "Chicago Face Database"
+    }
+}
